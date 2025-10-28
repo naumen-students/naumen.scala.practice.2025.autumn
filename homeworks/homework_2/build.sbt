@@ -2,8 +2,8 @@ name := "Lecture2"
 
 version := "0.1"
 
-scalaVersion := "2.12.10"
+scalaVersion := "2.12.18"
 
-libraryDependencies += "com.lihaoyi" %% "utest" % "0.5.3" % "test"
+libraryDependencies += "com.lihaoyi" %% "utest" % "0.7.10" % Test
 
 testFrameworks += new TestFramework("utest.runner.Framework")
