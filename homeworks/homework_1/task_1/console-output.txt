@@ -1,0 +1,34 @@
+scala> val myName = "Алехин Дима"
+ val greetings = List("Привет", "Hola", "Guten tag")
+
+ def reversed(s: String): String = s.reverse
+
+ greetings.foreach { g =>
+   println(s"$g, Скала! Это $myName")
+ }
+
+ val myNameReversed = reversed(myName)
+
+ greetings.foreach { g =>
+   println(s"$g, Скала! Это $myNameReversed")
+ }
+
+val myName: String = Алехин Дима
+
+scala> val greetings: List[String] = List(Привет, Hola, Guten tag)
+
+scala>
+scala> def reversed(s: String): String
+
+scala>
+scala>      |      | Привет, Скала! Это Алехин Дима
+Hola, Скала! Это Алехин Дима
+Guten tag, Скала! Это Алехин Дима
+
+scala>
+scala> val myNameReversed: String = амиД нихелА
+
+scala>
+scala>      |      | Привет, Скала! Это амиД нихелА
+Hola, Скала! Это амиД нихелА
+Guten tag, Скала! Это амиД нихелА
